@@ -14,3 +14,5 @@ What command lists all the brances in your local repo? Which one lists those in 
 To prevent specfic files and folders from being commit to a repo what should you do?
 -Create a .gitignore and put file endings you dont want pushed to GitHub 
 in there ex. .env
+
+Forgot to branch first
